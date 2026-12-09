@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./logo.png" />
-    <img src="./logo.png" alt="AION Technologies" width="320" />
-  </picture>
+  <img src="./aion-logo-outro.gif" alt="AION Technologies — Shaping a new era" width="640" />
 </p>
 
 <h1 align="center">AION TECHNOLOGIES</h1>
