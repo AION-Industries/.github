@@ -1,43 +1,47 @@
-<p align="center">
-  <img src="./aion-logo-outro.gif" alt="AION Technologies — Shaping a new era" width="640" />
-</p>
+<p align="center"><img src="https://raw.githubusercontent.com/AION-Industries/.github/main/assets/header.svg" alt="AION TECHNOLOGIES" width="100%"></p>
 
-<h1 align="center">AION TECHNOLOGIES</h1>
+<p align="center"><img src="https://raw.githubusercontent.com/AION-Industries/.github/main/assets/chip-status.svg" alt="STATUS ACTIVE" height="30"> <img src="https://raw.githubusercontent.com/AION-Industries/.github/main/assets/chip-mode.svg" alt="MODE OPEN SOURCE" height="30"> <img src="https://raw.githubusercontent.com/AION-Industries/.github/main/assets/chip-focus.svg" alt="FOCUS BUILDING" height="30"></p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?lines=Shaping+a+New+Era.&font=Fira+Code&size=20&pause=1000&color=C9D1D9&center=true&vCenter=true&width=435&height=45&duration=3000&repeat=false" />
-    <img src="https://readme-typing-svg.demolab.com/?lines=Shaping+a+New+Era.&font=Fira+Code&size=20&pause=1000&color=24292F&center=true&vCenter=true&width=435&height=45&duration=3000&repeat=false" alt="Shaping a New Era." />
-  </picture>
-</p>
+<img src="https://raw.githubusercontent.com/AION-Industries/.github/main/assets/sec-01-manifest.svg" alt="01 MANIFEST" width="100%">
 
-<p align="center">
-  AION is an independent technology initiative focused on designing and building software, AI-powered tools, and thoughtfully engineered digital products.
-</p>
+```text
+NAME    ::  Aion Technologies
+TYPE    ::  Technology organisation
+MODEL   ::  Open source, product-driven
+STATUS  ::  Active
+```
 
----
+We build software meant to last. This page is our live log: what we ship, the stack behind it, and how much is happening across our repositories right now.
 
-## Our Focus
+<img src="https://raw.githubusercontent.com/AION-Industries/.github/main/assets/sec-02-products.svg" alt="02 PRODUCTS" width="100%">
 
-- Software Engineering
-- Artificial Intelligence
-- Developer Tools
-- Digital Products and Experiences
+<table>
+<tr>
+<td width="33%" valign="top"><img src="https://raw.githubusercontent.com/AION-Industries/.github/main/assets/card-01.svg" alt="PRODUCT ALPHA" width="100%"></td>
+<td width="33%" valign="top"><img src="https://raw.githubusercontent.com/AION-Industries/.github/main/assets/card-02.svg" alt="PRODUCT BRAVO" width="100%"></td>
+<td width="33%" valign="top"><img src="https://raw.githubusercontent.com/AION-Industries/.github/main/assets/card-03.svg" alt="PRODUCT CHARLIE" width="100%"></td>
+</tr>
+</table>
 
----
+<img src="https://raw.githubusercontent.com/AION-Industries/.github/main/assets/sec-03-arsenal.svg" alt="03 ARSENAL" width="100%">
 
-## Our Philosophy
+<img src="https://raw.githubusercontent.com/AION-Industries/.github/main/assets/stack.svg" alt="Technology stack" width="100%">
 
-> We believe technology should be thoughtfully engineered, purposeful, reliable, and designed to create meaningful impact.
+<img src="https://raw.githubusercontent.com/AION-Industries/.github/main/assets/sec-04-charter.svg" alt="04 CHARTER" width="100%">
 
----
+- **Durable over trendy.** We pick tools and designs that still make sense in five years.
+- **Open by default.** Source, docs and roadmaps are public wherever possible.
+- **Quality is a feature.** Tests, reviews and honest documentation ship with the code.
+- **Small, sharp teams.** Ownership is clear and decisions are fast.
 
-## Our Projects
+<img src="https://raw.githubusercontent.com/AION-Industries/.github/main/assets/sec-05-orbit.svg" alt="05 ORBIT" width="100%">
 
-Our public projects and releases will be introduced here as they become ready for publication.
+<p align="center"><img src="https://raw.githubusercontent.com/AION-Industries/.github/output/radar.svg" alt="Contribution radar" width="100%"></p>
 
----
+<p align="center"><sub>Commit activity across the organisation's public repositories. Refreshes every 12 hours.</sub></p>
 
-<p align="center">
-  <strong>AION</strong> &nbsp;&middot;&nbsp; <em>Shaping a New Era.</em>
-</p>
+<img src="https://raw.githubusercontent.com/AION-Industries/.github/main/assets/sec-06-signal.svg" alt="06 OPEN CHANNEL" width="100%">
+
+Interested in what we build, or want to contribute? Open an issue or a discussion in any repository.
+
+<p align="center"><img src="https://raw.githubusercontent.com/AION-Industries/.github/main/assets/footer.svg" alt="End of transmission" width="100%"></p>

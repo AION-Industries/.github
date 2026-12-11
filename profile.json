@@ -1,0 +1,232 @@
+{
+  "kind": "org",
+  "login": "AION-Industries",
+  "repo": "AION-Industries/.github",
+  "branch": "main",
+  "theme": "aion",
+  "display_name": "AION TECHNOLOGIES",
+  "dial_text": "AION",
+  "include_private": false,
+  "header": {
+    "top": "AION TECHNOLOGIES  //  ORGANISATION NODE  //  ONLINE",
+    "status": "ALL SYSTEMS NOMINAL",
+    "tagline": "ENGINEERING  //  PRODUCTS  //  SYSTEMS",
+    "mission": "Build durable technology that keeps working long after the hype has moved on.",
+    "bottom": "AION  ·  TIME-TESTED ENGINEERING   ·   STATUS ACTIVE",
+    "dial_caption": "CHRONOGRAPH"
+  },
+  "chips": [
+    {
+      "key": "status",
+      "label": "STATUS",
+      "value": "ACTIVE",
+      "url": ""
+    },
+    {
+      "key": "mode",
+      "label": "MODE",
+      "value": "OPEN SOURCE",
+      "url": ""
+    },
+    {
+      "key": "focus",
+      "label": "FOCUS",
+      "value": "BUILDING",
+      "url": ""
+    }
+  ],
+  "sections": [
+    {
+      "id": "manifest",
+      "type": "identity",
+      "n": "01",
+      "title": "MANIFEST",
+      "tag": "ORGANISATION"
+    },
+    {
+      "id": "products",
+      "type": "projects",
+      "n": "02",
+      "title": "PRODUCTS",
+      "tag": "ACTIVE LINES"
+    },
+    {
+      "id": "arsenal",
+      "type": "stack",
+      "n": "03",
+      "title": "ARSENAL",
+      "tag": "TECHNOLOGY"
+    },
+    {
+      "id": "charter",
+      "type": "principles",
+      "n": "04",
+      "title": "CHARTER",
+      "tag": "OPERATING PRINCIPLES"
+    },
+    {
+      "id": "orbit",
+      "type": "radar",
+      "n": "05",
+      "title": "ORBIT",
+      "tag": "LIVE TELEMETRY"
+    },
+    {
+      "id": "signal",
+      "type": "contact",
+      "n": "06",
+      "title": "OPEN CHANNEL",
+      "tag": "CONTACT"
+    }
+  ],
+  "profile": [
+    [
+      "NAME",
+      "Aion Technologies"
+    ],
+    [
+      "TYPE",
+      "Technology organisation"
+    ],
+    [
+      "MODEL",
+      "Open source, product-driven"
+    ],
+    [
+      "STATUS",
+      "Active"
+    ]
+  ],
+  "bio": [
+    "We build software meant to last. This page is our live log: what we ship, the stack behind it, and how much is happening across our repositories right now."
+  ],
+  "project_columns": 3,
+  "projects": [
+    {
+      "name": "PRODUCT ALPHA",
+      "kind": "Platform",
+      "status": "Active",
+      "desc": "Replace this with a one-line pitch: what it does and who it is for.",
+      "tags": [
+        "PYTHON",
+        "API"
+      ],
+      "meta": "v1.0",
+      "url": ""
+    },
+    {
+      "name": "PRODUCT BRAVO",
+      "kind": "Application",
+      "status": "Active",
+      "desc": "Replace this with a one-line pitch: what it does and who it is for.",
+      "tags": [
+        "TYPESCRIPT",
+        "WEB"
+      ],
+      "meta": "beta",
+      "url": ""
+    },
+    {
+      "name": "PRODUCT CHARLIE",
+      "kind": "Library",
+      "status": "Planned",
+      "desc": "Replace this with a one-line pitch: what it does and who it is for.",
+      "tags": [
+        "PYTHON",
+        "SDK"
+      ],
+      "meta": "roadmap",
+      "url": ""
+    }
+  ],
+  "stack": [
+    {
+      "title": "LANGUAGES",
+      "items": [
+        {
+          "name": "PYTHON",
+          "abbr": "PY"
+        },
+        {
+          "name": "TYPESCRIPT",
+          "abbr": "TS"
+        },
+        {
+          "name": "GO",
+          "abbr": "GO"
+        },
+        {
+          "name": "BASH",
+          "abbr": "SH"
+        }
+      ]
+    },
+    {
+      "title": "PLATFORM",
+      "items": [
+        {
+          "name": "GIT",
+          "abbr": "GT"
+        },
+        {
+          "name": "DOCKER",
+          "abbr": "DK"
+        },
+        {
+          "name": "LINUX",
+          "abbr": "LX"
+        },
+        {
+          "name": "ACTIONS",
+          "abbr": "CI"
+        }
+      ]
+    },
+    {
+      "title": "AI",
+      "items": [
+        {
+          "name": "CLAUDE",
+          "abbr": "CL"
+        },
+        {
+          "name": "COPILOT",
+          "abbr": "CP"
+        }
+      ]
+    }
+  ],
+  "principles": [
+    [
+      "Durable over trendy",
+      "We pick tools and designs that still make sense in five years."
+    ],
+    [
+      "Open by default",
+      "Source, docs and roadmaps are public wherever possible."
+    ],
+    [
+      "Quality is a feature",
+      "Tests, reviews and honest documentation ship with the code."
+    ],
+    [
+      "Small, sharp teams",
+      "Ownership is clear and decisions are fast."
+    ]
+  ],
+  "radar": {
+    "title": "AION CHRONOGRAPH",
+    "subtitle": "COMMIT ORBIT  //  LAST 12 MONTHS",
+    "status": "SWEEP ACTIVE",
+    "alt": "Commit radar for Aion Technologies",
+    "caption": "Commit activity across the organisation's public repositories. Refreshes every 12 hours."
+  },
+  "contact": {
+    "text": "Interested in what we build, or want to contribute? Open an issue or a discussion in any repository.",
+    "links": []
+  },
+  "footer": {
+    "left": "//  END OF TRANSMISSION",
+    "right": "AION TECHNOLOGIES  ·  CHANNEL OPEN"
+  }
+}
