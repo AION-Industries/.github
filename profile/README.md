@@ -38,7 +38,7 @@ We build software meant to last. This page is our live log: what we ship, the st
 
 <p align="center"><img src="https://raw.githubusercontent.com/AION-Industries/.github/output/radar.svg" alt="Contribution radar" width="100%"></p>
 
-<p align="center"><sub>Commit activity across the organisation's public repositories. Refreshes every 12 hours.</sub></p>
+<p align="center"><sub>Live commit orbit across all organisation repositories — private repos included as aggregate counts only. Refreshes every 12 hours.</sub></p>
 
 <img src="https://raw.githubusercontent.com/AION-Industries/.github/main/assets/sec-06-signal.svg" alt="06 OPEN CHANNEL" width="100%">
 

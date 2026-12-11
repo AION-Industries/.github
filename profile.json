@@ -6,7 +6,7 @@
   "theme": "aion",
   "display_name": "AION TECHNOLOGIES",
   "dial_text": "AION",
-  "include_private": false,
+  "include_private": true,
   "header": {
     "top": "AION TECHNOLOGIES  //  ORGANISATION NODE  //  ONLINE",
     "status": "ALL SYSTEMS NOMINAL",
@@ -219,7 +219,7 @@
     "subtitle": "COMMIT ORBIT  //  LAST 12 MONTHS",
     "status": "SWEEP ACTIVE",
     "alt": "Commit radar for Aion Technologies",
-    "caption": "Commit activity across the organisation's public repositories. Refreshes every 12 hours."
+    "caption": "Live commit orbit across all organisation repositories — private repos included as aggregate counts only. Refreshes every 12 hours."
   },
   "contact": {
     "text": "Interested in what we build, or want to contribute? Open an issue or a discussion in any repository.",
